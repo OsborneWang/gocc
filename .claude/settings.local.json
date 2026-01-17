@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(go mod init:*)",
+      "Bash(go get:*)",
+      "Bash(go build:*)",
+      "Bash(go mod tidy:*)",
+      "Bash(.\\\\goconnect.exe help:*)",
+      "Bash(./goconnect.exe help:*)",
+      "Bash(./goconnect.exe list:*)",
+      "Bash(./gocc.exe help:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}
